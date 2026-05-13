@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -28,8 +29,8 @@ export default function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex justify-between items-center">
-        <Link href="/" className="font-cinzel text-3xl text-gold tracking-[0.2em]">
-          AJ
+        <Link href="/" className="flex items-center">
+          <Image src="/logo.png" alt="Ambica Jewellers" width={120} height={48} className="h-10 w-auto" style={{ clipPath: "inset(3%)" }} />
         </Link>
         <div className="hidden md:flex gap-10">
           {["Collections", "Wholesale", "The Craft", "Contact"].map((item) => (

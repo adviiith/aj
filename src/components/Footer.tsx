@@ -4,7 +4,9 @@ export default function Footer() {
   return (
     <footer className="py-20 bg-bg border-t border-gold/10 px-6 text-center">
       <div className="max-w-7xl mx-auto">
-        <div className="font-cinzel text-5xl text-gold tracking-[0.3em] mb-12">AJ</div>
+        <div className="mb-12 flex justify-center">
+          <img src="/logo.png" alt="Ambica Jewellers" className="h-20 w-auto" style={{ clipPath: "inset(3%)" }} />
+        </div>
         
         <nav className="flex flex-wrap justify-center gap-10 mb-12">
           {["Privacy", "Terms", "Wholesale", "Instagram", "Facebook"].map((item) => (

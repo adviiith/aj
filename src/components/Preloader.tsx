@@ -39,8 +39,8 @@ export default function Preloader() {
       className="fixed inset-0 bg-bg z-[10000] flex items-center justify-center overflow-hidden"
     >
       <div className="text-center">
-        <div className="loader-logo opacity-0 translate-y-8 font-cinzel text-5xl text-gold tracking-[0.3em] mb-4">
-          AJ
+        <div className="loader-logo opacity-0 translate-y-8 mb-4">
+          <img src="/logo.png" alt="Ambica Jewellers" className="h-20 w-auto mx-auto" style={{ clipPath: "inset(3%)" }} />
         </div>
         <div className="loader-line h-px bg-gold mx-auto w-0" />
       </div>

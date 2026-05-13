@@ -3,12 +3,12 @@
 import { motion } from "framer-motion";
 
 const brands = [
-  { name: "Heritage Gold", region: "Rajasthan" },
-  { name: "Royal Diamonds", region: "Punjab" },
-  { name: "Vedic Arts", region: "Delhi" },
-  { name: "Marwar Jewels", region: "Jodhpur" },
-  { name: "Classic Chains", region: "Ahmedabad" },
-  { name: "Pure Filigree", region: "Jaipur" },
+  { name: "YUG (Tanvi Exports)", region: "Rajkot", logo: "/yug.png" },
+  { name: "Surya Gold", region: "Mumbai", logo: "/surya.png" },
+  { name: "Agrim Jewels", region: "Coimbatore", logo: "/agrim.png" },
+  { name: "Indo Italian Jewellery", region: "Rajkot", logo: "/indo.png" },
+  { name: "Machine Chain", region: "Mumbai", logo: "/machine.png" },
+  { name: "Fancy Chain", region: "Mumbai", logo: "/fancy.png" },
 ];
 
 export default function Wholesale() {
@@ -20,7 +20,7 @@ export default function Wholesale() {
             Trusted by India&apos;s finest <br /> jewellery houses
           </h2>
           <p className="text-gold tracking-[0.2em] text-sm md:text-base">
-            Ambica Jewellers distributes for leading brands across Rajasthan and Punjab.
+            Ambica Jewellers distributes for leading brands across India.
           </p>
         </div>
 
@@ -34,8 +34,13 @@ export default function Wholesale() {
               viewport={{ once: true }}
               className="glass p-12 text-center group hover:border-gold transition-all duration-500"
             >
-              <div className="h-16 flex items-center justify-center border border-dashed border-gold/30 text-gold/30 font-cinzel text-[0.6rem] tracking-[0.4em] mb-8 group-hover:border-gold/60 group-hover:text-gold/60 transition-colors">
-                LOGO
+              <div className="h-20 flex items-center justify-center mb-8">
+                <img
+                  src={brand.logo}
+                  alt={brand.name}
+                  className="max-h-full max-w-[160px] object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-500"
+                  style={{ clipPath: "inset(3%)" }}
+                />
               </div>
               <h4 className="font-cinzel text-xl text-cream mb-2">{brand.name}</h4>
               <span className="text-[0.6rem] tracking-[0.3em] text-gold uppercase">{brand.region}</span>
